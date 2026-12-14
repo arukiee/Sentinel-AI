@@ -1,0 +1,10 @@
+.git
+.venv
+**/__pycache__
+backend/data
+frontend/node_modules
+frontend/dist
+ml/data
+ml/evaluation/*.csv
+ml/artifacts
+.env
